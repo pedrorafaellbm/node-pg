@@ -1,0 +1,23 @@
+{
+  "name": "pg",
+  "version": "1.0.0",
+  "description": "vendo o pg",
+  "main": "aula01.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pedrorafaellbm/node-pg.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pedrorafaellbm/node-pg/issues"
+  },
+  "homepage": "https://github.com/pedrorafaellbm/node-pg#readme",
+  "keywords": [],
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}
